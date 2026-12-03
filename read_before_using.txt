@@ -1,0 +1,1 @@
+Hi! This is my collection of dotfiles, which means some of them might not match your setup... Enjoy using them!
